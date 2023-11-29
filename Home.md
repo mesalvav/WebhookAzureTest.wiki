@@ -1,2 +1,2 @@
 Welcome to the WebhookAzureTest wiki!
-this is the Home page
+This is the Home page
